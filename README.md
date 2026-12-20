@@ -1,8 +1,6 @@
 # Netflix_eda_analysis
 Exploratory data analysis of Netflix movies and TV shows using Python.
 
-# Netflix EDA Analysis 🎬
-
 ## Overview
 An Exploratory Data Analysis (EDA) of Netflix titles to understand content distribution, addition trends, genres, production countries, and content duration.
 
